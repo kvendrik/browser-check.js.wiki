@@ -1,0 +1,1 @@
+To be able to contribute to the tool you first need to understand the infrastructure the tool is build on. We won't go into depth about the tool itself but we go through how the logic behind the tool works as this is the part that requires the most work.
