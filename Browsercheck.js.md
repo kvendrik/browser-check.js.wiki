@@ -31,7 +31,7 @@ An object with the results ordered by status. Every status has its own object ar
 ```
 
 #### `Browsercheck.checkFeatureSupported(featureDetails)`
-Checks a if a single feature is supported in all the browser versions in `checkVersions`.
+Checks if a single feature is supported in all the browser versions in `checkVersions`.
 
 ##### Parameters
 
